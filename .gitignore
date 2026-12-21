@@ -1,0 +1,12 @@
+# Set DB_SERVER, DB_NAME, DB_USERNAME and DB_PASSWORD outside the web root.
+# Keep exam.sql schema-only. Export live data outside the repository.
+.env
+.env.*
+*.log
+*.sql
+!/exam.sql
+*.sql.gz
+*.bak
+*.sqlite*
+*.pem
+*.key
